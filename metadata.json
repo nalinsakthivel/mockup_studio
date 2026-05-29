@@ -1,0 +1,6 @@
+{
+  "name": "Mockup Studio",
+  "description": "Upload, design, or type your brand logo and preview it in real-time on premium mockups including t-shirts, ceramic mugs, hoodies, and canvas bags, with touch-guided scaling and placement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
